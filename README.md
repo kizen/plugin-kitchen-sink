@@ -97,9 +97,11 @@ App-provided dashlets, one per block type plus a communication demo:
 - **dashboardBlock** — the fully-specified reference: sizing config, `when` gating, styles,
   and event scripts that repaint in place and log the worker context.
 - **homepageBlock** — opens one of this app's views with `showViewInModal` and reads the
-  submitted form values back.
+  submitted form values back. Also opens Kizen's Log Activity and Schedule Activity modals
+  with `openLogActivityModal` and `openScheduleActivityModal`.
 - **chartGroupBlock** — reads install config (`this.config.contextValue`) into its markup.
-- **recordBlock** — minimal config, documenting the packager defaults.
+- **recordBlock** — minimal config, documenting the packager defaults. Its buttons log or
+  schedule an activity for the record on screen.
 - **pingBlock / pongBlock** — cross-block dispatch with
   `this.communicate.runBlockScript()`: place both on the same page and volley between them.
   Also demonstrates `sessionData` for state that survives remounts.
